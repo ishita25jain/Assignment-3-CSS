@@ -1,0 +1,144 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(195, 159, 187);
+}
+
+.header{
+    margin: 20px auto;
+    width: 400px;
+    border: 3px solid rgb(27, 137, 66);
+    border-radius: 20px;
+    color: rgb(17, 93, 67);
+    text-align: center;
+    background-color: rgb(211, 186, 152);
+    font-style: italic;
+    box-shadow: 8px 8px rgb(111, 149, 54);
+}
+
+.address-top{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    align-items: center;
+}
+
+.address, .visit, .rating{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: rgb(6, 64, 114);
+
+    padding: 10px;
+
+    background-color: rgb(219, 221, 151);
+
+    border: 5px solid rgb(13, 118, 64);
+    border-radius: 10px;
+    box-shadow: 8px 8px rgb(15, 86, 40);
+
+    text-align: center;
+
+    width: 250px;
+    height: 250px;
+}
+
+.address-card{
+    width: 250px;
+    height: 250px;
+
+    border: 5px solid rgb(13, 118, 64);
+    border-radius: 10px;
+    box-shadow: 8px 8px rgb(15, 86, 40);
+}
+
+.address-card img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+.address-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    align-items: center;
+}
+
+.submit-btn{
+    
+    background-color: rgb(39, 99, 12);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px 15px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+    
+.middle-body{
+    border: 8px solid rgb(13, 89, 13);
+}
+
+.footer{
+    border: 8px solid green;
+    width: 800px;
+    text-align: center;
+    margin: 50px auto;
+    padding: 20px;
+    color: rgb(73, 16, 16);
+    background-color: rgb(224, 159, 68);
+}
+
+.footer h2{
+    margin-bottom: 20px;
+}
+
+.my-store{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.fruits,
+.vegetables{
+    background-color: rgb(223, 223, 161);
+    width: 50%;
+    padding: 20px;
+    color: rgb(73, 16, 16);
+}
+
+.other-items{
+    margin-top: 20px;
+    background-color: rgb(223, 223, 161);
+    padding: 20px;
+}
+
+.fix-footer{
+    position: fixed;
+    display: flex;
+
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    margin: 20px auto;
+    width: 400px;
+    padding: 10px;
+
+    border: 3px solid rgb(27, 137, 66);
+    border-radius: 20px;
+
+    color: rgb(17, 93, 67);
+    background-color: rgb(211, 186, 152);
+    box-shadow: 8px 8px rgb(111, 149, 54);
+
+    text-align: center;
+    align-items: center;
+    
+    justify-content: space-around;
+    
+}
